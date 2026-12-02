@@ -19,3 +19,5 @@ VERIFY_STACK.mysql = \
 		if [ -n "$$meta" ]; then \
 			echo "ERROR: expected binlog_row_metadata to be absent on 5.7, got: $$meta"; exit 1; fi; \
 		echo "binlog_row_metadata absent, as expected on 5.7";; esac
+
+# merge queue driver selection test (test/dd-b-mysql)
