@@ -504,3 +504,5 @@ help:
 	olake.destination.all.start olake.destination.all.stop olake.destination.all.teardown olake.destination.all.restart olake.destination.all.refresh \
 	olake.all.start olake.all.stop olake.all.teardown olake.all.restart olake.all.refresh \
 	test.discover test.sync test.2pc test.unit test.build.all help
+
+# merge queue driver selection test (test/dd-d-mixed)
