@@ -11,3 +11,5 @@ test.kafka.rebalance: prepare.kafka
 
 HELP_TARGETS += test.kafka.rebalance
 HELP.test.kafka.rebalance = Kafka consumer-group rebalance recovery tests
+
+# merge queue driver selection test (test/dd-c-kafka)
